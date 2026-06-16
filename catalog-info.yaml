@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: angular-pro
+  description: Sample
+  annotations:
+    github.com/project-slug: udhayakiran-2609/angular-pro
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: angular-pro
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/uk
